@@ -3,7 +3,6 @@ d3_tooltips opens the 'Diablo III.exe' process and scans its 32 bits virtual mem
 d3_tooltips reads the memory and tries to locate data structures I call tooltips:
 
 ![ToolTip](http://img15.hostingpics.net/pics/713593tooltip.png)
-[Old layout](http://img4.hostingpics.net/pics/589103tooltips.png)
 
 Legend of the picture:
 - Light blue : ToolTip hash
